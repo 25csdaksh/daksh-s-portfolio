@@ -1,5 +1,49 @@
 export const projectsData = [
   {
+    id: "nidanlens-ai",
+    title: "nidanLens_AI — Medical Report Intelligence",
+    category: "HealthTech & AI Intelligence",
+    tagline: "Understand Your Reports. See Your Health Clearly.",
+    featuredBadge: "Production HealthTech AI",
+    year: "2026",
+    role: "Lead Full-Stack & AI Systems Architect",
+    summary: "An educational AI-powered medical report intelligence platform. Upload lab reports in PDF, JPG, or PNG formats to extract structured clinical parameters, visualize reference ranges, and receive clear, plain-English AI explanations.",
+    problemSolved: "Patients often struggle to interpret dense medical lab reports filled with clinical abbreviations, complex units, and confusing reference ranges without clear educational context.",
+    solution: "Built an AI-powered report analysis pipeline that ingests PDF, JPG, and PNG lab reports, extracts structured biomarkers and reference ranges, and generates clear educational explanations.",
+    keyFeatures: [
+      "Multi-Format Lab Report Ingestion: Supports PDF, JPG, and PNG medical reports",
+      "Structured Parameter Extraction: Parses biomarkers, values, units, and normal reference ranges",
+      "Educational AI Explanations: Translates complex clinical terms into clear, understandable insights",
+      "Visual Health Clarity: Highlights normal vs. out-of-range markers for quick comprehension",
+      "Fast, Responsive Web Experience built with React, Vite & modern AI APIs"
+    ],
+    technologies: ["React", "Vite", "Tailwind CSS", "Generative AI", "OCR / Document Parsing", "REST APIs"],
+    accentColor: "#0EA5E9",
+    githubUrl: "https://github.com/25csdaksh",
+    liveUrl: "https://nidanlens-ai.vercel.app/",
+    stats: {
+      formats: "PDF, JPG & PNG",
+      focus: "Medical Report AI",
+      clarity: "Structured Insights"
+    },
+    codeSnippet: `export async function analyzeMedicalReport(file) {
+  // Step 1: Extract structured biomarkers from PDF, JPG, or PNG
+  const extracted = await documentParser.extractParameters(file);
+
+  // Step 2: Map values against clinical reference ranges
+  const structuredParams = extracted.map(param => ({
+    name: param.name,
+    value: param.value,
+    unit: param.unit,
+    range: param.referenceRange,
+    status: evaluateRangeStatus(param.value, param.referenceRange)
+  }));
+
+  // Step 3: Generate educational AI explanation
+  return await aiExplainer.summarize({ parameters: structuredParams });
+}`
+  },
+  {
     id: "adhyayan-lm",
     title: "Adhyayan LM — AI Study Platform",
     category: "GenAI & Knowledge Systems",

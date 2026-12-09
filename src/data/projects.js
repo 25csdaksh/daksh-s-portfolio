@@ -21,6 +21,7 @@ export const projectsData = [
     accentColor: "#0EA5E9",
     githubUrl: "https://github.com/25csdaksh",
     liveUrl: "https://nidanlens-ai.vercel.app/",
+    coverImage: "/projects/nidanlens-ai-cover.jpg",
     stats: {
       formats: "PDF, JPG & PNG",
       focus: "Medical Report AI",

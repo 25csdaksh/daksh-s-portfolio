@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C++ Notes</title>
+<style>
+:root{--bg:#f5f0ff;--surface:#fff;--text:#26193f;--muted:#6b5b8c;--accent:#6d28d9;--code-bg:#2a1650;--code-text:#efe7ff;--border:#ddd0f5}
+@media (prefers-color-scheme:dark){:root{--bg:#170f26;--surface:#21163a;--text:#ece6f8;--muted:#b3a3d1;--accent:#b794f6;--code-bg:#100a1c;--code-text:#e8dcff;--border:#3a2a5e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Georgia,"Times New Roman",serif;display:flex;flex-wrap:wrap}
+nav{width:240px;padding:24px 20px;position:sticky;top:0;align-self:flex-start;height:100vh;overflow-y:auto;border-right:1px solid var(--border);font-family:system-ui,Arial,sans-serif;font-size:14px}
+nav h2{margin:0 0 12px;font-size:18px}
+nav a{display:block;padding:4px 0;color:var(--muted);text-decoration:none}
+nav a:hover,nav a:focus-visible{color:var(--accent)}
+main{flex:1;min-width:0;max-width:820px;padding:32px 28px 64px}
+h1{font-size:2rem;margin:0 0 4px}
+h2{margin-top:2.4rem;padding-bottom:6px;border-bottom:2px solid var(--accent);font-size:1.4rem}
+h3{margin-top:1.4rem;font-size:1.1rem}
+.lead{color:var(--muted);margin-top:0}
+pre{background:var(--code-bg);color:var(--code-text);padding:14px 16px;border-radius:6px;overflow-x:auto;font:13.5px/1.55 Consolas,Menlo,monospace}
+code{font-family:Consolas,Menlo,monospace;font-size:.9em;background:var(--surface);border:1px solid var(--border);padding:1px 5px;border-radius:3px}
+pre code{background:none;border:0;padding:0}
+.table-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid var(--border);padding:7px 10px;text-align:left}
+th{background:var(--surface)}
+.tip{border-left:4px solid var(--accent);background:var(--surface);padding:10px 14px;margin:14px 0}
+@media (max-width:760px){nav{position:static;width:100%;height:auto;border-right:0;border-bottom:1px solid var(--border)}main{padding:20px 16px}}
+</style>
+</head>
+<body>
+<nav>
+<h2>C++ Notes</h2>
+<a href="#intro">1. Introduction</a>
+<a href="#basics">2. Basics &amp; Data Types</a>
+<a href="#control">3. Control Flow</a>
+<a href="#functions">4. Functions</a>
+<a href="#pointers">5. Pointers &amp; References</a>
+<a href="#oop">6. Classes &amp; OOP</a>
+<a href="#inherit">7. Inheritance &amp; Polymorphism</a>
+<a href="#stl">8. STL</a>
+<a href="#memory">9. Memory &amp; Smart Pointers</a>
+<a href="#templates">10. Templates</a>
+<a href="#exceptions">11. Exceptions &amp; Files</a>
+<a href="#modern">12. Modern C++</a>
+</nav>
+<main>
+<h1>C++ Notes</h1>
+<p class="lead">A compact reference covering core C++ through modern C++ (C++11 and later).</p>
+
+<h2 id="intro">1. Introduction</h2>
+<p>C++ is a compiled, statically typed, multi-paradigm language (procedural, object-oriented, generic) created by Bjarne Stroustrup as an extension of C. It gives direct control over memory and performance.</p>
+<pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    cout &lt;&lt; "Hello, World!" &lt;&lt; endl;
+    return 0;
+}</code></pre>
+<p>Compile and run: <code>g++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></p>
+
+<h2 id="basics">2. Basics &amp; Data Types</h2>
+<div class="table-wrap"><table>
+<tr><th>Type</th><th>Typical size</th><th>Example</th></tr>
+<tr><td>int</td><td>4 bytes</td><td><code>int a = 10;</code></td></tr>
+<tr><td>float / double</td><td>4 / 8 bytes</td><td><code>double pi = 3.14159;</code></td></tr>
+<tr><td>char</td><td>1 byte</td><td><code>char c = 'A';</code></td></tr>
+<tr><td>bool</td><td>1 byte</td><td><code>bool ok = true;</code></td></tr>
+<tr><td>long long</td><td>8 bytes</td><td><code>long long big = 1e12;</code></td></tr>
+</table></div>
+<pre><code>const int MAX = 100;     // constant
+auto x = 5;              // type deduced as int
+int n; cin &gt;&gt; n;         // input
+string s = "C++";        // #include &lt;string&gt;</code></pre>
+
+<h2 id="control">3. Control Flow</h2>
+<pre><code>if (x &gt; 0) { /* ... */ } else if (x == 0) { /* ... */ } else { /* ... */ }
+
+switch (choice) {
+    case 1: cout &lt;&lt; "One"; break;
+    default: cout &lt;&lt; "Other";
+}
+
+for (int i = 0; i &lt; 5; i++) { }
+for (int v : vec) { }        // range-based for
+while (cond) { }
+do { } while (cond);</code></pre>
+
+<h2 id="functions">4. Functions</h2>
+<pre><code>int add(int a, int b = 0) { return a + b; }   // default argument
+void swapVals(int&amp; a, int&amp; b) { int t = a; a = b; b = t; }  // pass by reference
+
+int square(int x);          // declaration (prototype)
+inline int cube(int x) { return x * x * x; }
+
+// Overloading
+double area(double r)           { return 3.14159 * r * r; }
+double area(double l, double w) { return l * w; }</code></pre>
+
+<h2 id="pointers">5. Pointers &amp; References</h2>
+<pre><code>int a = 10;
+int* p = &amp;a;     // p stores address of a
+*p = 20;         // dereference: a is now 20
+int&amp; r = a;      // r is an alias of a
+
+int* arr = new int[5];   // dynamic allocation
+delete[] arr;            // free it
+nullptr                  // null pointer constant</code></pre>
+<div class="tip"><strong>Tip:</strong> Prefer references and smart pointers over raw pointers whenever possible.</div>
+
+<h2 id="oop">6. Classes &amp; OOP</h2>
+<p>The four pillars: encapsulation, abstraction, inheritance, polymorphism.</p>
+<pre><code>class Student {
+private:
+    string name;
+    int age;
+public:
+    Student(string n, int a) : name(n), age(a) {}   // constructor
+    ~Student() {}                                    // destructor
+    string getName() const { return name; }
+    void setAge(int a) { age = a; }
+    static int count;                                // shared by all objects
+};
+
+Student s("Asha", 20);
+cout &lt;&lt; s.getName();</code></pre>
+<ul>
+<li><code>public</code>: accessible everywhere; <code>private</code>: only inside the class; <code>protected</code>: class and derived classes.</li>
+<li>Rule of Three/Five: if you define a destructor, copy constructor or copy assignment, consider defining all (plus move operations).</li>
+<li><code>this</code> is a pointer to the current object.</li>
+</ul>
+
+<h2 id="inherit">7. Inheritance &amp; Polymorphism</h2>
+<pre><code>class Shape {
+public:
+    virtual double area() const = 0;   // pure virtual: abstract class
+    virtual ~Shape() = default;        // virtual destructor
+};
+
+class Circle : public Shape {
+    double r;
+public:
+    Circle(double r) : r(r) {}
+    double area() const override { return 3.14159 * r * r; }
+};
+
+Shape* s = new Circle(2);
+cout &lt;&lt; s-&gt;area();    // runtime polymorphism
+delete s;</code></pre>
+<p>Operator overloading example: <code>Point operator+(const Point&amp; o) const { return Point(x+o.x, y+o.y); }</code></p>
+
+<h2 id="stl">8. Standard Template Library (STL)</h2>
+<div class="table-wrap"><table>
+<tr><th>Container</th><th>Description</th><th>Notes</th></tr>
+<tr><td><code>vector</code></td><td>Dynamic array</td><td>O(1) random access, amortized O(1) push_back</td></tr>
+<tr><td><code>list</code></td><td>Doubly linked list</td><td>O(1) insert/erase at known position</td></tr>
+<tr><td><code>deque</code></td><td>Double-ended queue</td><td>Fast at both ends</td></tr>
+<tr><td><code>set / map</code></td><td>Ordered (balanced tree)</td><td>O(log n) operations</td></tr>
+<tr><td><code>unordered_set / unordered_map</code></td><td>Hash table</td><td>O(1) average</td></tr>
+<tr><td><code>stack / queue / priority_queue</code></td><td>Adapters</td><td>LIFO / FIFO / heap</td></tr>
+</table></div>
+<pre><code>#include &lt;vector&gt;
+#include &lt;algorithm&gt;
+#include &lt;map&gt;
+
+vector&lt;int&gt; v = {5, 2, 9, 1};
+v.push_back(7);
+sort(v.begin(), v.end());
+sort(v.begin(), v.end(), [](int a, int b){ return a &gt; b; });  // lambda
+
+map&lt;string,int&gt; m;
+m["apple"] = 3;
+for (auto&amp; [key, val] : m) cout &lt;&lt; key &lt;&lt; ' ' &lt;&lt; val &lt;&lt; '\n';
+
+auto it = find(v.begin(), v.end(), 9);</code></pre>
+<p>Common algorithms: <code>sort, find, count, reverse, accumulate, max_element, binary_search, unique</code>.</p>
+
+<h2 id="memory">9. Memory &amp; Smart Pointers</h2>
+<pre><code>#include &lt;memory&gt;
+
+unique_ptr&lt;int&gt; u = make_unique&lt;int&gt;(10);    // single owner
+shared_ptr&lt;int&gt; s1 = make_shared&lt;int&gt;(20);   // reference counted
+shared_ptr&lt;int&gt; s2 = s1;                     // count = 2
+weak_ptr&lt;int&gt; w = s1;                        // non-owning, breaks cycles</code></pre>
+<p><strong>RAII</strong> (Resource Acquisition Is Initialization): tie a resource's lifetime to an object so it is released automatically in the destructor. This avoids leaks.</p>
+
+<h2 id="templates">10. Templates</h2>
+<pre><code>template &lt;typename T&gt;
+T maxOf(T a, T b) { return (a &gt; b) ? a : b; }
+
+template &lt;typename T&gt;
+class Box {
+    T value;
+public:
+    Box(T v) : value(v) {}
+    T get() const { return value; }
+};
+
+maxOf&lt;int&gt;(3, 7);
+Box&lt;string&gt; b("hi");</code></pre>
+
+<h2 id="exceptions">11. Exceptions &amp; File Handling</h2>
+<pre><code>try {
+    if (b == 0) throw runtime_error("Divide by zero");
+} catch (const exception&amp; e) {
+    cerr &lt;&lt; e.what();
+}
+
+#include &lt;fstream&gt;
+ofstream out("data.txt");  out &lt;&lt; "Hello\n";  out.close();
+ifstream in("data.txt");
+string line;
+while (getline(in, line)) cout &lt;&lt; line &lt;&lt; '\n';</code></pre>
+
+<h2 id="modern">12. Modern C++ Highlights</h2>
+<ul>
+<li><strong>C++11:</strong> <code>auto</code>, lambdas, move semantics (<code>std::move</code>), <code>nullptr</code>, smart pointers, range-based for.</li>
+<li><strong>C++14:</strong> generic lambdas, <code>make_unique</code>.</li>
+<li><strong>C++17:</strong> structured bindings, <code>optional</code>, <code>variant</code>, <code>string_view</code>, <code>if constexpr</code>.</li>
+<li><strong>C++20:</strong> concepts, ranges, coroutines, modules, <code>&lt;=&gt;</code> spaceship operator.</li>
+<li><strong>C++23:</strong> <code>std::expected</code>, <code>std::print</code>, <code>std::mdspan</code>.</li>
+</ul>
+<div class="tip"><strong>Best practices:</strong> use <code>const</code> and <code>constexpr</code>, prefer STL containers over raw arrays, avoid <code>using namespace std;</code> in headers, and never use manual <code>new</code>/<code>delete</code> when a smart pointer works.</div>
+</main>
+</body>
+</html>

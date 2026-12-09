@@ -29,6 +29,8 @@ export function GiftForCodersSection({ onOpenGiftModal }) {
     if (id === "html-course") return <FileCode2 className="w-6 h-6 text-orange-500 dark:text-orange-400" />;
     if (id === "css-notes") return <Palette className="w-6 h-6 text-teal-600 dark:text-teal-400" />;
     if (id === "js-notes") return <Sparkles className="w-6 h-6 text-amber-500 dark:text-amber-400" />;
+    if (id === "cpp-notes") return <Terminal className="w-6 h-6 text-purple-500 dark:text-purple-400" />;
+    if (id === "llm-roadmap") return <Cpu className="w-6 h-6 text-pink-500 dark:text-pink-400" />;
     return <Layers className="w-6 h-6 text-cyan-600 dark:text-cyan-400" />;
   };
 
@@ -73,6 +75,26 @@ export function GiftForCodersSection({ onOpenGiftModal }) {
         emoji: "⚡"
       };
     }
+    if (id === "cpp-notes") {
+      return {
+        gradient: "from-purple-600 via-violet-600 to-indigo-600",
+        shadow: "shadow-purple-500/25",
+        border: "border-purple-400/30",
+        text: "C++ Core to Modern C++23",
+        sub: "12 Chapters • OOP, STL & RAII",
+        emoji: "🚀"
+      };
+    }
+    if (id === "llm-roadmap") {
+      return {
+        gradient: "from-indigo-600 via-purple-600 to-pink-600",
+        shadow: "shadow-pink-500/25",
+        border: "border-pink-400/30",
+        text: "LLM Developer Roadmap",
+        sub: "10 Days • 60 Hours • RAG & FastAPI",
+        emoji: "🤖"
+      };
+    }
     return {
       gradient: "from-cyan-600 via-sky-600 to-blue-600",
       shadow: "shadow-cyan-500/25",
@@ -95,6 +117,12 @@ export function GiftForCodersSection({ onOpenGiftModal }) {
     }
     if (id === "js-notes") {
       return "bg-amber-100 text-amber-900 border-amber-300 dark:bg-amber-500/15 dark:text-amber-300 dark:border-amber-500/30";
+    }
+    if (id === "cpp-notes") {
+      return "bg-purple-100 text-purple-900 border-purple-300 dark:bg-purple-500/15 dark:text-purple-300 dark:border-purple-500/30";
+    }
+    if (id === "llm-roadmap") {
+      return "bg-pink-100 text-pink-900 border-pink-300 dark:bg-pink-500/15 dark:text-pink-300 dark:border-pink-500/30";
     }
     return "bg-cyan-100 text-cyan-900 border-cyan-300 dark:bg-cyan-500/15 dark:text-cyan-300 dark:border-cyan-500/30";
   };

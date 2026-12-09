@@ -253,5 +253,83 @@ export const giftNotesData = [
       "19 · Hooks Quick Reference Table",
       "20 · Modern React Best Practices"
     ]
+  },
+  {
+    id: "cpp-notes",
+    title: "C++ — Core to Modern C++ Notes",
+    subtitle: "Compact reference from OOP & STL to smart pointers & C++23",
+    tagline: "cpp-notes.hpp",
+    badge: "12 Chapters",
+    color: "#a855f7",
+    gradient: "from-purple-600 via-violet-600 to-indigo-500",
+    borderGlow: "rgba(168, 85, 247, 0.4)",
+    bgTone: "bg-[#170f26]",
+    accentClass: "text-purple-400",
+    borderClass: "border-purple-500/40",
+    topicsCount: "12 Chapters",
+    fileUrl: "/notes/cpp-notes.html",
+    downloadName: "Cpp_Notes_Daksh_Soni.html",
+    description:
+      "A compact C++ reference covering core C++ through modern C++ (C++11 to C++23): data types, pointers & references, OOP, inheritance & polymorphism, STL containers & algorithms, RAII & smart pointers, templates, exceptions, and file handling.",
+    features: [
+      "Core C++ to Modern C++11/14/17/20/23 highlights",
+      "Pointers, references & RAII smart pointers",
+      "OOP, inheritance & runtime polymorphism",
+      "STL containers & algorithms quick reference",
+      "Templates, exceptions & file I/O examples",
+      "Dark/Light adaptive layout with sticky sidebar"
+    ],
+    chapters: [
+      "01 · Introduction",
+      "02 · Basics & Data Types",
+      "03 · Control Flow",
+      "04 · Functions",
+      "05 · Pointers & References",
+      "06 · Classes & OOP",
+      "07 · Inheritance & Polymorphism",
+      "08 · Standard Template Library (STL)",
+      "09 · Memory & Smart Pointers",
+      "10 · Templates",
+      "11 · Exceptions & File Handling",
+      "12 · Modern C++ Highlights"
+    ]
+  },
+  {
+    id: "llm-roadmap",
+    title: "10-Day LLM Developer Training Roadmap",
+    subtitle: "Beginner to Hackathon-Ready AI / LLM Developer (60 Hours)",
+    tagline: "llm-roadmap.py",
+    badge: "AI / LLM Track",
+    color: "#ec4899",
+    gradient: "from-indigo-500 via-purple-500 to-pink-500",
+    borderGlow: "rgba(236, 72, 153, 0.4)",
+    bgTone: "bg-[#140d24]",
+    accentClass: "text-pink-400",
+    borderClass: "border-pink-500/40",
+    topicsCount: "10 Days • 60 Hours",
+    fileUrl: "/notes/llm-roadmap.html",
+    downloadName: "LLM_Developer_Training_Roadmap_Daksh_Soni.html",
+    description:
+      "A practical mentor-led 10-day training plan for Python beginners to become hackathon-ready AI / LLM developers — covering Python, Gemini/OpenAI APIs, Prompt Engineering, Hugging Face, Embeddings, RAG, AI Agents, Tool Calling, FastAPI, and Deployment.",
+    features: [
+      "10-day structured 6-hour/day schedule",
+      "Hands-on assignments & evaluation marks (110 pts)",
+      "RAG, Embeddings & Tool Calling deep-dive",
+      "FastAPI backend & project folder structure",
+      "Security checklist for API keys & guardrails",
+      "Final hackathon readiness scorecard"
+    ],
+    chapters: [
+      "Day 01 · Python Fundamentals",
+      "Day 02 · Python for AI Development",
+      "Day 03 · AI, ML, NLP & LLM Fundamentals",
+      "Day 04 · Prompt Engineering & LLM APIs",
+      "Day 05 · Hugging Face, NLP & Embeddings",
+      "Day 06 · RAG: Retrieval-Augmented Generation",
+      "Day 07 · AI Agents, Tool Calling & Safety",
+      "Day 08 · FastAPI & Full LLM Application",
+      "Day 09 · Hackathon Project Development",
+      "Day 10 · Testing, Deployment & Final Evaluation"
+    ]
   }
 ];

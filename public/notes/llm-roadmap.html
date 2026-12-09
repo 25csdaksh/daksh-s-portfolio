@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10-Day LLM Developer Training Roadmap</title>
+<style>
+:root{--bg:#f8fafc;--surface:#ffffff;--text:#0f172a;--muted:#475569;--accent:#6366f1;--accent2:#ec4899;--code-bg:#0f172a;--code-text:#e2e8f0;--border:#e2e8f0}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0914;--surface:#151226;--text:#f1f5f9;--muted:#94a3b8;--accent:#818cf8;--accent2:#f472b6;--code-bg:#05040a;--code-text:#e2e8f0;--border:#262042}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15.5px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;display:flex;flex-wrap:wrap}
+nav{width:260px;padding:24px 20px;position:sticky;top:0;align-self:flex-start;height:100vh;overflow-y:auto;border-right:1px solid var(--border);font-size:13.5px;background:var(--surface)}
+nav h2{margin:0 0 12px;font-size:16px;color:var(--accent)}
+nav a{display:block;padding:5px 0;color:var(--muted);text-decoration:none;border-radius:4px}
+nav a:hover,nav a:focus-visible{color:var(--accent)}
+main{flex:1;min-width:0;max-width:900px;padding:32px 32px 72px}
+h1{font-size:2.1rem;margin:0 0 6px;line-height:1.2}
+h2{margin-top:2.5rem;padding-bottom:8px;border-bottom:2px solid var(--accent);font-size:1.35rem}
+h3{margin-top:1.2rem;font-size:1.05rem;color:var(--accent)}
+.lead{color:var(--muted);margin-top:0;font-size:1.05rem}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
+.badge{background:var(--surface);border:1px solid var(--border);padding:4px 12px;border-radius:999px;font-size:12.5px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:16px 0}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:14px 16px}
+.card strong{display:block;font-size:1.3rem;color:var(--accent)}
+.card span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+.day-box{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:10px;padding:18px 20px;margin:18px 0}
+.day-meta{font-size:12.5px;font-weight:700;color:var(--accent2);text-transform:uppercase;letter-spacing:.6px}
+.day-box h3{margin:4px 0 10px;font-size:1.2rem;color:var(--text)}
+.table-wrap{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:.9rem;background:var(--surface)}
+th,td{border:1px solid var(--border);padding:8px 12px;text-align:left}
+th{background:rgba(99,102,241,.08)}
+pre{background:var(--code-bg);color:var(--code-text);padding:16px;border-radius:8px;overflow-x:auto;font:13px/1.55 Consolas,Menlo,monospace}
+.tip{border-left:4px solid var(--accent2);background:var(--surface);padding:12px 16px;margin:16px 0;border-radius:0 8px 8px 0}
+@media (max-width:800px){nav{position:static;width:100%;height:auto;border-right:0;border-bottom:1px solid var(--border)}main{padding:20px 16px}}
+</style>
+</head>
+<body>
+<nav>
+<h2>LLM Roadmap (10 Days)</h2>
+<a href="#overview">Program Overview</a>
+<a href="#roadmap">10-Day Visual Path</a>
+<a href="#day1">Day 01 · Python Fundamentals</a>
+<a href="#day2">Day 02 · Python for AI Dev</a>
+<a href="#day3">Day 03 · AI, ML, NLP &amp; LLM</a>
+<a href="#day4">Day 04 · Prompting &amp; APIs</a>
+<a href="#day5">Day 05 · Hugging Face &amp; Embeddings</a>
+<a href="#day6">Day 06 · RAG Systems</a>
+<a href="#day7">Day 07 · Agents &amp; Tool Calling</a>
+<a href="#day8">Day 08 · FastAPI &amp; Full App</a>
+<a href="#day9">Day 09 · Hackathon Project</a>
+<a href="#day10">Day 10 · Testing &amp; Demo</a>
+<a href="#structure">Project Structure &amp; Security</a>
+<a href="#scorecard">Final Scorecard</a>
+</nav>
+<main>
+<h1>LLM Developer Training Roadmap</h1>
+<p class="lead">Beginner to Hackathon-Ready AI / LLM Developer — Mentor-Led, Practical, 10 Days • 60 Hours.</p>
+<div class="badges">
+<span class="badge">Python</span>
+<span class="badge">Gemini / OpenAI API</span>
+<span class="badge">Hugging Face</span>
+<span class="badge">RAG</span>
+<span class="badge">FastAPI</span>
+</div>
+
+<h2 id="overview">Program Overview</h2>
+<div class="grid">
+<div class="card"><strong>10 Days</strong><span>Duration</span></div>
+<div class="card"><strong>60 Hours</strong><span>Total Commitment</span></div>
+<div class="card"><strong>6 h / day</strong><span>Daily Commitment</span></div>
+<div class="card"><strong>110 Marks</strong><span>Total Evaluation</span></div>
+</div>
+<p>This program helps a complete Python beginner build a practical foundation in LLM application development in 10 focused days. The goal is to independently build and integrate a useful LLM-powered module for a hackathon.</p>
+
+<h3>Recommended Daily Routine (6 Hours)</h3>
+<div class="table-wrap"><table>
+<tr><th>Activity</th><th>Duration</th><th>Purpose</th></tr>
+<tr><td>Concepts / theory</td><td>1 hour</td><td>Understand the key idea</td></tr>
+<tr><td>Guided coding</td><td>2 hours</td><td>Code along with mentor</td></tr>
+<tr><td>Independent practice</td><td>1.5 hours</td><td>Solve tasks without copying</td></tr>
+<tr><td>Assignment / review</td><td>1 hour</td><td>Build and review a mini-project</td></tr>
+<tr><td>Quiz / recap</td><td>30 minutes</td><td>Check understanding</td></tr>
+</table></div>
+
+<h2 id="roadmap">The 10-Day Roadmap &amp; Phases</h2>
+<div class="table-wrap"><table>
+<tr><th>Phase</th><th>Days</th><th>Focus Areas</th></tr>
+<tr><td><strong>Foundation</strong></td><td>Days 1–2</td><td>Python fundamentals, JSON, APIs, error handling, environments.</td></tr>
+<tr><td><strong>LLM Core</strong></td><td>Days 3–5</td><td>How LLMs work, prompt engineering, LLM APIs, Hugging Face, embeddings, semantic search.</td></tr>
+<tr><td><strong>Advanced</strong></td><td>Days 6–7</td><td>RAG with citations, tool calling, agents, guardrails and prompt injection.</td></tr>
+<tr><td><strong>Build &amp; Ship</strong></td><td>Days 8–10</td><td>FastAPI app, hackathon MVP, testing, deployment and demo.</td></tr>
+</table></div>
+
+<div class="day-box" id="day1">
+<div class="day-meta">Day 01 | Foundation • 10 Marks</div>
+<h3>Python Fundamentals</h3>
+<ul>
+<li>Variables, data types (string, integer, float, boolean), operators</li>
+<li>Conditional statements (if/elif/else) and loops (for/while)</li>
+<li>Lists, dictionaries, functions, return values, basic modules</li>
+</ul>
+<p><strong>Assignment — Student Performance Analyzer:</strong> Take student name and five subject marks; calculate total, average, grade, and pass/fail.</p>
+</div>
+
+<div class="day-box" id="day2">
+<div class="day-meta">Day 02 | Foundation • 10 Marks</div>
+<h3>Python for AI Development</h3>
+<ul>
+<li>Functions and parameters; lists / dictionaries in depth</li>
+<li>JSON reading and writing; file handling</li>
+<li>Exception handling (try/except), modules, pip and virtual environments</li>
+<li>HTTP requests, API response parsing, environment variables</li>
+</ul>
+<p><strong>Assignment — Weather API Application:</strong> Accept a city, call a weather API, parse the response and display weather information with helpful error handling.</p>
+</div>
+
+<div class="day-box" id="day3">
+<div class="day-meta">Day 03 | LLM Core • 10 Marks</div>
+<h3>AI, ML, NLP &amp; LLM Fundamentals</h3>
+<ul>
+<li>AI vs Machine Learning vs Deep Learning vs NLP</li>
+<li>What an LLM is (GPT, Gemini, Claude); training vs inference; parameters, tokens &amp; context windows</li>
+<li>Transformer architecture, attention and hallucinations</li>
+</ul>
+<p><strong>Assignment — LLM Experiment Notebook:</strong> Test 10 prompts and record prompt, response, quality, possible hallucination, and improved prompt.</p>
+</div>
+
+<div class="day-box" id="day4">
+<div class="day-meta">Day 04 | LLM Core • 10 Marks</div>
+<h3>Prompt Engineering &amp; LLM APIs</h3>
+<ul>
+<li>API keys, system prompt vs user prompt, zero-shot and few-shot prompting</li>
+<li>Structured outputs and JSON responses</li>
+<li>Temperature, token limits, rate limits, API errors &amp; secret management</li>
+</ul>
+<p><strong>Assignment — AI Study Assistant:</strong> Working API-powered chatbot supporting user questions, system instructions, Gujarati responses, history, and error handling.</p>
+</div>
+
+<div class="day-box" id="day5">
+<div class="day-meta">Day 05 | LLM Core • 10 Marks</div>
+<h3>Hugging Face, NLP &amp; Embeddings</h3>
+<ul>
+<li>Hugging Face Hub, pretrained models, Transformers and tokenizers</li>
+<li>Text classification and sentiment analysis</li>
+<li>Embeddings, semantic similarity and cosine similarity</li>
+</ul>
+<p><strong>Assignment — Semantic Search Engine:</strong> Create document embeddings, accept a query, calculate similarity and return top 3 matches.</p>
+</div>
+
+<div class="day-box" id="day6">
+<div class="day-meta">Day 06 | Advanced • 15 Marks (Most Important Hackathon Skill)</div>
+<h3>RAG: Retrieval-Augmented Generation</h3>
+<ul>
+<li>RAG vs fine-tuning; document loading, text extraction and chunking</li>
+<li>Embeddings and vector databases (ChromaDB)</li>
+<li>Retrieval, context injection, generation &amp; source citations</li>
+</ul>
+<p><strong>Assignment — PDF Question Answering Chatbot:</strong> Ask 10 test questions and provide grounded answers from a 10–20 page PDF with source/page citations.</p>
+</div>
+
+<div class="day-box" id="day7">
+<div class="day-meta">Day 07 | Advanced • 10 Marks</div>
+<h3>AI Agents, Tool Calling &amp; Safety</h3>
+<ul>
+<li>Function calling / tool calling; AI agents and multi-step workflows</li>
+<li>Conversation memory, guardrails and prompt injection</li>
+<li>Basic awareness of fine-tuning and LoRA</li>
+</ul>
+<p><strong>Assignment — AI Calculator + FAQ Assistant:</strong> Assistant selects calculator, custom Python function, or FAQ lookup tool and explains results.</p>
+</div>
+
+<div class="day-box" id="day8">
+<div class="day-meta">Day 08 | Build &amp; Ship • 10 Marks</div>
+<h3>FastAPI &amp; Full LLM Application</h3>
+<ul>
+<li>FastAPI and REST APIs (GET/POST), Pydantic validation</li>
+<li>CORS, environment variables and error handling</li>
+<li>Streamlit or React frontend integration</li>
+</ul>
+<p><strong>Assignment — Mini AI Web Application:</strong> End-to-end app with frontend input, POST /chat endpoint, LLM response, loading state, and error handling.</p>
+</div>
+
+<div class="day-box" id="day9">
+<div class="day-meta">Day 09 | Build &amp; Ship • 15 Marks</div>
+<h3>Hackathon Project Development</h3>
+<ul>
+<li>Problem statement, target users, pain points &amp; MVP scope</li>
+<li>Architecture diagram, core LLM/RAG/API module, frontend/backend integration</li>
+</ul>
+<p><strong>Assignment — Build One Working AI Module:</strong> GitHub repo, working module, API, basic UI, README and demo.</p>
+</div>
+
+<div class="day-box" id="day10">
+<div class="day-meta">Day 10 | Build &amp; Ship • 10 Marks</div>
+<h3>Testing, Deployment &amp; Final Evaluation</h3>
+<ul>
+<li>Unit &amp; integration testing, LLM evaluation and hallucination tests</li>
+<li>Latency, token usage, cost optimization, logging &amp; deployment</li>
+</ul>
+<p><strong>Assignment — Final Project Demo:</strong> Demo-ready application, README, test report, and architecture diagram.</p>
+</div>
+
+<h2 id="structure">Project Structure &amp; Security</h2>
+<pre><code>llm-hackathon-project/
+├── app/
+│   ├── main.py              # FastAPI app
+│   ├── config.py
+│   ├── routes/chat.py
+│   ├── services/
+│   │   ├── llm_service.py   # LLM calls
+│   │   ├── rag_service.py   # RAG logic
+│   │   └── embedding_service.py
+│   ├── utils/prompt_templates.py
+│   └── schemas/request.py
+├── data/
+├── tests/                   # Automated tests
+├── .env                     # secrets: never commit
+├── .env.example
+├── .gitignore
+├── requirements.txt
+└── README.md</code></pre>
+<div class="tip"><strong>Security Checklist:</strong> Keep API keys in environment variables, add <code>.env</code> to <code>.gitignore</code>, never expose keys in frontend code, validate inputs/tool arguments, and treat model outputs as untrusted until validated.</div>
+
+<h2 id="scorecard">Final Scorecard (Target: 75 / 110)</h2>
+<p>Recommended learning sequence: <strong>Python → LLM API → Prompt Engineering → Embeddings → RAG → FastAPI → Hackathon MVP</strong>.</p>
+</main>
+</body>
+</html>

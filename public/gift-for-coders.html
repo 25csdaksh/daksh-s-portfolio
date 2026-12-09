@@ -900,6 +900,70 @@
           </div>
         </div>
 
+        <!-- 6. C++ Notes -->
+        <div class="note-card" style="--card-glow: rgba(168, 85, 247, 0.28);">
+          <div class="card-top">
+            <div class="card-header">
+              <div class="card-icon" style="background: rgba(168, 85, 247, 0.14); border-color: rgba(168, 85, 247, 0.35); color: #c084fc;">🚀</div>
+              <span class="card-badge" style="color: #c084fc;">12 Chapters</span>
+            </div>
+            <h3>C++ — Core to Modern C++ Notes</h3>
+            <p class="card-sub">Compact reference from OOP &amp; STL to smart pointers &amp; C++23.</p>
+            <ul class="card-features">
+              <li>Core C++ to Modern C++11/14/17/20/23 highlights</li>
+              <li>Pointers, references &amp; RAII smart pointers</li>
+              <li>OOP, inheritance &amp; runtime polymorphism</li>
+              <li>STL containers &amp; algorithms quick reference</li>
+              <li>Templates, exceptions &amp; file I/O examples</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a href="/notes/cpp-notes.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="font-weight: 800; font-size: 13.5px; background: linear-gradient(135deg, #9333ea, #6366f1);">
+              🚀 Open C++ Notes in New Tab ↗
+            </a>
+            <div class="card-actions-row">
+              <button onclick="switchNote('cpp-notes'); document.getElementById('interactive-reader').scrollIntoView({behavior: 'smooth'});" class="btn btn-secondary" style="flex: 1;">
+                👁️ Preview
+              </button>
+              <a href="/notes/cpp-notes.html" download="Cpp_Notes_Daksh_Soni.html" class="btn btn-secondary" style="flex: 1;">
+                ↓ HTML
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. 10-Day LLM Developer Training Roadmap -->
+        <div class="note-card" style="--card-glow: rgba(236, 72, 153, 0.28);">
+          <div class="card-top">
+            <div class="card-header">
+              <div class="card-icon" style="background: rgba(236, 72, 153, 0.14); border-color: rgba(236, 72, 153, 0.35); color: #f472b6;">🤖</div>
+              <span class="card-badge" style="color: #f472b6;">10 Days • 60 Hours</span>
+            </div>
+            <h3>10-Day LLM Developer Training Roadmap</h3>
+            <p class="card-sub">Beginner to Hackathon-Ready AI / LLM Developer plan.</p>
+            <ul class="card-features">
+              <li>10-day structured 6-hour/day schedule</li>
+              <li>Hands-on assignments &amp; evaluation marks (110 pts)</li>
+              <li>RAG, Embeddings &amp; Tool Calling deep-dive</li>
+              <li>FastAPI backend &amp; project folder structure</li>
+              <li>Security checklist &amp; final readiness scorecard</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a href="/notes/llm-roadmap.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="font-weight: 800; font-size: 13.5px; background: linear-gradient(135deg, #6366f1, #ec4899);">
+              🚀 Open LLM Roadmap in New Tab ↗
+            </a>
+            <div class="card-actions-row">
+              <button onclick="switchNote('llm-roadmap'); document.getElementById('interactive-reader').scrollIntoView({behavior: 'smooth'});" class="btn btn-secondary" style="flex: 1;">
+                👁️ Preview
+              </button>
+              <a href="/notes/llm-roadmap.html" download="LLM_Developer_Training_Roadmap_Daksh_Soni.html" class="btn btn-secondary" style="flex: 1;">
+                ↓ HTML
+              </a>
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
 
@@ -921,6 +985,12 @@
           </button>
           <button class="tab-btn tab-react" onclick="switchNote('react-notes')">
             <span>⚛️ React.js</span>
+          </button>
+          <button class="tab-btn" onclick="switchNote('cpp-notes')">
+            <span>🚀 C++ Notes</span>
+          </button>
+          <button class="tab-btn" onclick="switchNote('llm-roadmap')">
+            <span>🤖 LLM Roadmap</span>
           </button>
         </div>
 
@@ -1004,6 +1074,20 @@
         file: 'react-notes.jsx',
         badge: '20 Sections · Hooks & Architecture',
         downloadName: 'React_Short_Notes_Daksh_Soni.html',
+        activeClass: 'tab-react'
+      },
+      'cpp-notes': {
+        url: '/notes/cpp-notes.html',
+        file: 'cpp-notes.hpp',
+        badge: '12 Sections · Core to Modern C++23',
+        downloadName: 'Cpp_Notes_Daksh_Soni.html',
+        activeClass: 'tab-c'
+      },
+      'llm-roadmap': {
+        url: '/notes/llm-roadmap.html',
+        file: 'llm-roadmap.py',
+        badge: '10 Days · 60 Hours · RAG & FastAPI',
+        downloadName: 'LLM_Developer_Training_Roadmap_Daksh_Soni.html',
         activeClass: 'tab-react'
       }
     };

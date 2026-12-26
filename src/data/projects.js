@@ -1,5 +1,39 @@
 export const projectsData = [
   {
+    id: "devkrupalens",
+    title: "DevkrupaLens — Gold Purity Analyzer",
+    category: "FinTech & Jewellery Intelligence",
+    tagline: "Instant Gold Purity, Karatage & Hallmarking Intelligence",
+    featuredBadge: "Production Jewellery AI",
+    year: "2026",
+    role: "Lead Full-Stack & Systems Architect",
+    summary: "A modern, installable PWA & web platform for gold purity analysis and jewellery valuation. Enables jewellers and customers to calculate karatage, analyze purity percentages, verify hallmarking standards, and compute accurate gold pricing.",
+    problemSolved: "Jewellers and buyers often face manual calculation errors when converting between 24K, 22K, 18K, and 14K purity percentages, making charges, and net gold weight.",
+    solution: "Built a fast, mobile-first PWA (DevkrupaLens) with instant karat-to-purity conversion, precision valuation calculators, and a clean luxury UI.",
+    keyFeatures: [
+      "Instant Gold Purity & Karatage Analyzer (24K, 22K, 18K, 14K)",
+      "Progressive Web App (PWA) with offline-ready mobile installation",
+      "Precision Weight, Wastage & Valuation Calculation Engine",
+      "Clean, luxury dark-gold UI built for jewellery showrooms & customers"
+    ],
+    technologies: ["React", "Vite", "Tailwind CSS", "PWA", "JavaScript"],
+    accentColor: "#F59E0B",
+    githubUrl: "https://github.com/25csdaksh",
+    liveUrl: "https://devkrupalens.vercel.app/",
+    coverImage: "/projects/devkrupalens-cover.jpg",
+    stats: {
+      platform: "Web & PWA",
+      domain: "Gold Purity AI",
+      precision: "24K–14K Karatage"
+    },
+    codeSnippet: `export function calculateGoldPurity({ weightGrams, karat }) {
+  const purityRatio = karat / 24;
+  const pureGoldGrams = +(weightGrams * purityRatio).toFixed(4);
+  const purityPercent = +(purityRatio * 100).toFixed(2);
+  return { karat, purityPercent, pureGoldGrams };
+}`
+  },
+  {
     id: "nidanlens-ai",
     title: "nidanLens_AI — Medical Report Intelligence",
     category: "HealthTech & AI Intelligence",

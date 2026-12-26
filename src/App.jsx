@@ -15,6 +15,7 @@ import { HeroSection } from "./sections/HeroSection";
 import { AboutSection } from "./sections/AboutSection";
 import { CertificatesSection } from "./sections/CertificatesSection";
 import { ProjectsSection } from "./sections/ProjectsSection";
+import { AppsSection } from "./sections/AppsSection";
 import { HackathonsSection } from "./sections/HackathonsSection";
 import { GiftForCodersSection } from "./sections/GiftForCodersSection";
 import { BlogSection } from "./sections/BlogSection";
@@ -133,6 +134,7 @@ export default function App() {
         <AboutSection />
         <CertificatesSection onOpenLearning={() => setLearningOpen(true)} />
         <ProjectsSection onSelectProject={(p) => setSelectedProject(p)} />
+        <AppsSection />
         <HackathonsSection onSelectProject={(p) => setSelectedProject(p)} />
         <GiftForCodersSection onOpenGiftModal={handleOpenGift} />
         <BlogSection onSelectPost={(post) => setSelectedPost(post)} />
